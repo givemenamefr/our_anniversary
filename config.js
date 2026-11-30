@@ -47,7 +47,7 @@ const SITE = {
   // ---------- GALLERY ----------
   galleryTitle: "Бидний нандин мөчүүд",
   gallery: [
-    { photo: "love9.jpg", caption: "Алтан нарны туяанд" },
+    { photo: "love1.jpg", caption: "Алтан нарны туяанд" },
     { photo: "love7.jpg", caption: "Ням гарагийн намуухан өглөө" },
     { photo: "love3.jpg", caption: "Бидний дуу дахин эгшиглэнэ" },
     { photo: "love4.jpg", caption: "Чамтай хамт төөрөх ч сайхан" },
